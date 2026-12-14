@@ -40,13 +40,17 @@ With Volumetric Fogs / Com o Volumetric Fogs
 4. Ative o Volumetric Fogs e comece a jogar.
 
 
-## CurseForge
+## CrateMC
 
 
-## CurseForge
+## CrateMC
 
 
-CurseForge: https://www.curseforge.com/members/eduardokennn
+Get Volumetric Fogs on CrateMC: https://cratemc.com/pt/post/volumetric-fogs
+
+My CrateMC profile: https://cratemc.com/pt/user/EduardoKENnn
 
 
-Perfil no CurseForge: https://www.curseforge.com/members/eduardokennn
+Baixe o Volumetric Fogs no CrateMC: https://cratemc.com/pt/post/volumetric-fogs
+
+Meu perfil no CrateMC: https://cratemc.com/pt/user/EduardoKENnn
